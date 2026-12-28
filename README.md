@@ -16,19 +16,6 @@ The objective is to strengthen my foundations in Python, mathematics, data handl
 - Data literacy and basic dataset understanding
 - Development environment and GitHub setup
 
-### Week 2 – [Add Official Week 2 Topic]
-- Learning notes and concepts
-- Practical exercises
-- Assignments and implementation
-- Results and supporting evidence
-
-### Week 3 – [Add Official Week 3 Topic]
-- Learning notes and concepts
-- Practical exercises
-- Assignments and implementation
-- Results and supporting evidence
-
-
 ## Technologies and Tools
 - Python
 - Jupyter Notebook
