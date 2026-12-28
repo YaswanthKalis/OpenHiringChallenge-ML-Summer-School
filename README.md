@@ -1,4 +1,4 @@
-# Amazon ML Summer School - OpenHiring Challenge
+# ML Summer School - OpenHiring Challenge
 
 ## About
 This repository documents my learning journey, practical exercises, assignments, and progress as part of the Amazon ML Summer School 2026 challenge by my college.
